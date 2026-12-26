@@ -1,0 +1,45 @@
+name: Błąd
+description: Defekt — tytuł, kroki, oczekiwane, rzeczywiste, środowisko i dowód.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tytuł Issue mówi w jednej linii, co się zepsuło i gdzie. Poniżej — pole na każdą część raportu o błędzie.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Kroki
+      description: Lista numerowana, jedna czynność w wierszu — od samego początku (logowanie, „Zresetuj moje dane”).
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Oczekiwane
+      description: Co powinno się stać według wymagania — z numerem wymagania (W…).
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Rzeczywiste
+      description: Co pokazał sklep — napisy i kwoty z ekranu, dosłownie.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Środowisko
+      description: Przeglądarka i jej wersja, system operacyjny, rozmiar okna, wersja sklepu ze stopki.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Dowód
+      description: Odpowiedź serwera, tekst błędu lub linia logu — w bloku kodu, żeby tekst został dokładnie taki sam.
